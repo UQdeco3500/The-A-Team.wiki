@@ -10,6 +10,8 @@
 **3. Prototype Development (Figma)**
 * Tool Used: Figma was utilised to generate a visual representation of the application.
 * Design Considerations: Focused on a streamlined flow and key features, such as exercise schedules, social interactions, and user-friendly interfaces, based on user interviews.
+![Home page](https://github.com/UQdeco3500/The-A-Team/blob/main/Report%20Images/WhatsApp%20Image%202023-10-26%20at%208.11.03%20AM.jpeg)
+![Upload page](https://github.com/UQdeco3500/The-A-Team/blob/main/Report%20Images/WhatsApp%20Image%202023-10-26%20at%208.11.03%20AM%20(1).jpeg)
 
 **4. User Testing and Iterations**
 * Methodology: Conducted user testing with a sample group on the prototype.
@@ -19,6 +21,8 @@
 **5. Re-evaluation & Prototype Testing:**
 * Methodology: Modified the prototype based on user feedback.
 * Outcomes: Developed design elements in accordance with user preferences.
+![Workout tracking](https://github.com/UQdeco3500/The-A-Team/blob/main/Report%20Images/Trackedworkout.jpeg)
+![Leaderboard ](https://github.com/UQdeco3500/The-A-Team/blob/main/Report%20Images/Leaderboard.jpeg)
 
 **6. Implementation Tools**
 * Front-end Development (REACT)
