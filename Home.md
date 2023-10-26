@@ -104,7 +104,7 @@ Refined prototype design evaluations based on user feedback. This is a crucial p
 * Took the initiative to design a conference poster that comprehensively described the problem space, conceptual framework, and iterative design process of the project. This graphic serves as a concise and persuasive overview for conference presentations, demonstrating the project's journey and key highlights.
 * Exhibited effective leadership by supervising the completion of tasks, ensuring that everyone meet their deadlines, and keeping the group informed of pertinent project updates.
 * Maintained documentation after each stand-up meeting, summarizing progress, challenges, and action items. This contributed to a transparent and well-documented project development process.
-* Composing the design overview report, which incorporates the entire project journey, from problem space identification to the design process along with this contribution list and referencing of the whole project. This report is a comprehensive guide to the project's evolution.
+* Composing the design overview report, which incorporates the entire project journey, from problem space identification to the design process along with the contribution list, referencing, and the ethical considerations of the whole project. This report is a comprehensive guide to the project's evolution.
 
 **3. PRANAV KRISHNA BIJU**
 * Created the low-fidelity prototype design using Figma. This included the initial design of 12 pages showcasing essential functionalities like timetable uploading, receiving customized workout plans, exercise swapping, and sharing user results.
