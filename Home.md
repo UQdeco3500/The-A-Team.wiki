@@ -22,7 +22,30 @@ We focus on university students between 18 and 25 who are pursuing a variety of 
 Our target audience's choices informed the solution: 
 1. An innovative way to seamlessly integrate health advice into calendars. 
 2. Complete health reports with useful information. 
-3. Customised fitness and wellness advice based on goals and biometrics
+3. Customized fitness and wellness advice based on goals and biometrics.
+
+# **Evolution of Design Prototype: Key Enhancements**
+**1. Transition from Simple Stat Sharing to Leaderboard**
+
+Initially, the communal aspect consisted of users sharing their exercise data.
+Recognising the potential for increased engagement, a dynamic leaderboard system was implemented. This not only motivates users but also promotes healthy competition and a sense of community.
+
+**2. Revamped Schedule Input Method**
+
+Originally, users uploaded their exercise schedules.
+In response to user feedback, the strategy was modified to provide greater flexibility. Users can now select specific time segments when they are available, making the experience more user-friendly and customizable.
+
+**3.  Enriched Workout Content with More Weight Exercises**
+
+The initial workout programmes had a specific composition, which evolved in response to user input.
+User feedback highlighted a preference for exercises involving weights. As a result, the workout regimens were expanded to include a wider variety of weight exercises to accommodate a variety of fitness objectives and preferences.
+
+**4. Overall Design Overhaul**
+
+The initial design included specific elements such as background images, icon styles, and a menu bar.
+With a comprehensive redesign, a holistic transformation was achieved. Background images, icon designs, and the menu bar were redesigned to improve the application's aesthetic, user experience, and visual appeal.
+
+These key enhancements reflect the iterative nature of the design process, which is driven by user feedback and a commitment to developing a fitness application that exceeds user expectations.
 
 # **Design Process**
 **1. User Interviews**
