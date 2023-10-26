@@ -17,6 +17,7 @@
 * Methodology: Conducted user testing with a sample group on the prototype.
 * Outcomes: Collecting usability feedback and identifying areas for enhancement.
 * Refined Requirements: Users favoured weight-related exercises, workout videos, multiple plan options, a goal tracker, time window selection, companion exercises, and a simplified website flow.
+![Workout Schedule](https://github.com/UQdeco3500/The-A-Team/blob/main/Report%20Images/WorkoutSchedule.jpeg)
 
 **5. Re-evaluation & Prototype Testing:**
 * Methodology: Modified the prototype based on user feedback.
