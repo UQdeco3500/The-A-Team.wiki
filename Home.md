@@ -27,25 +27,41 @@ Our target audience's choices informed the solution:
 # **Evolution of Design Prototype: Key Enhancements**
 **1. Transition from Simple Stat Sharing to Leaderboard**
 
+![FigmaShare](https://github.com/UQdeco3500/The-A-Team/blob/main/Report%20Images/Screenshot%202023-10-26%20194354.png)
+
 Initially, the communal aspect consisted of users sharing their exercise data.
 Recognising the potential for increased engagement, a dynamic leaderboard system was implemented. This not only motivates users but also promotes healthy competition and a sense of community.
 
+![finalLeaderBoard](https://github.com/UQdeco3500/The-A-Team/blob/main/Report%20Images/Leaderboard.jpeg)
+
 **2. Revamped Schedule Input Method**
+
+![Prototype Schedule Uploader](https://github.com/UQdeco3500/The-A-Team/blob/main/Report%20Images/Screenshot%202023-10-26%20195005.png)
 
 Originally, users uploaded their exercise schedules.
 In response to user feedback, the strategy was modified to provide greater flexibility. Users can now select specific time segments when they are available, making the experience more user-friendly and customizable.
 
+![Final design](https://github.com/UQdeco3500/The-A-Team/blob/main/Report%20Images/Schedule.jpeg)
+
 **3.  Enriched Workout Content with More Weight Exercises**
+
+![Prototype](https://github.com/UQdeco3500/The-A-Team/blob/main/Report%20Images/Screenshot%202023-10-26%20194440.png)
 
 The initial workout programmes had a specific composition, which evolved in response to user input.
 User feedback highlighted a preference for exercises involving weights. As a result, the workout regimens were expanded to include a wider variety of weight exercises to accommodate a variety of fitness objectives and preferences.
+
+![Final](https://github.com/UQdeco3500/The-A-Team/blob/main/Report%20Images/WorkoutSchedule.jpeg)
 
 **4. Overall Design Overhaul**
 
 The initial design included specific elements such as background images, icon styles, and a menu bar.
 With a comprehensive redesign, a holistic transformation was achieved. Background images, icon designs, and the menu bar were redesigned to improve the application's aesthetic, user experience, and visual appeal.
 
+![Prototype](https://github.com/UQdeco3500/The-A-Team/blob/main/Report%20Images/Screenshot%202023-10-26%20195432.png)
+
 These key enhancements reflect the iterative nature of the design process, which is driven by user feedback and a commitment to developing a fitness application that exceeds user expectations.
+
+![Final](https://github.com/UQdeco3500/The-A-Team/blob/main/Report%20Images/WhatsApp%20Image%202023-10-26%20at%208.11.03%20AM.jpeg)
 
 # **Design Process**
 **1. User Interviews**
@@ -60,20 +76,15 @@ These key enhancements reflect the iterative nature of the design process, which
 **3. Prototype Development (Figma)**
 * Tool Used: Figma was utilised to generate a visual representation of the application.
 * Design Considerations: Focused on a streamlined flow and key features, such as exercise schedules, social interactions, and user-friendly interfaces, based on user interviews.
-![Home page](https://github.com/UQdeco3500/The-A-Team/blob/main/Report%20Images/WhatsApp%20Image%202023-10-26%20at%208.11.03%20AM.jpeg)
-![Upload page](https://github.com/UQdeco3500/The-A-Team/blob/main/Report%20Images/WhatsApp%20Image%202023-10-26%20at%208.11.03%20AM%20(1).jpeg)
 
 **4. User Testing and Iterations**
 * Methodology: Conducted user testing with a sample group on the prototype.
 * Outcomes: Collecting usability feedback and identifying areas for enhancement.
 * Refined Requirements: Users favoured weight-related exercises, workout videos, multiple plan options, a goal tracker, time window selection, companion exercises, and a simplified website flow.
-![Workout Schedule](https://github.com/UQdeco3500/The-A-Team/blob/main/Report%20Images/WorkoutSchedule.jpeg)
 
 **5. Re-evaluation & Prototype Testing:**
 * Methodology: Modified the prototype based on user feedback.
 * Outcomes: Developed design elements in accordance with user preferences.
-![Workout tracking](https://github.com/UQdeco3500/The-A-Team/blob/main/Report%20Images/Trackedworkout.jpeg)
-![Leaderboard ](https://github.com/UQdeco3500/The-A-Team/blob/main/Report%20Images/Leaderboard.jpeg)
 
 **6. Implementation Tools**
 * Front-end Development (REACT)
