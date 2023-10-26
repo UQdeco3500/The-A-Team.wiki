@@ -24,6 +24,7 @@ Refined prototype design evaluations based on user feedback. This is a crucial p
 
 **4. .PRANAV**
 * Conducted interviews with 5 users at the project's outset, contributing to the understanding of majority patterns and user requirements for each criterion through targeted questioning.
+* Converted the Figma design into react Web and also made it mobile-device friendly.
 * Based on the initial prototype design, contributed to the collection of feedback from 5 users, to identify areas for enhancement and refinement.
 * Contributed significantly to the coding and implementation of the application's exercise swapping feature. This functionality allows for a more personalized fitness experience by enhancing user customization.
 * Responsible for refining and perfecting the prototype design, concentrating on modifications and enhancements that will enhance the overall aesthetic appeal and user experience.
